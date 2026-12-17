@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="art/ic_launcher_nightly.svg" width="110" alt="Re:anime X Nightly Logo" />
+<img src="https://raw.githubusercontent.com/ObitoAbyss/Re-Anime-X/main/art/ic_launcher_nightly.svg" width="96" height="96" alt="Re:anime X Nightly Logo" />
 
-# Re:anime X Nightly
+<h1>RE:ANIME X NIGHTLY</h1>
 
-**Early-access preview builds of [Re:anime X](https://github.com/ObitoAbyss/Re-Anime-X) — built automatically from the `Beta` branch.**
+<p><strong>Early-access preview builds of <a href="https://github.com/ObitoAbyss/Re-Anime-X">Re:anime X</a>.</strong><br/> Built automatically from the <code>Beta</code> branch — installs side-by-side without replacing Stable.</p>
 
-  
+<p> <a href="https://github.com/ObitoAbyss/Re-Anime-X-Nightly/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-NIGHTLY%20APK-7C3AED?style=flat&logo=android&logoColor=C4B5FD&labelColor=161B22" alt="Download Latest Nightly APK" width="225" /></a>&nbsp;&nbsp; <a href="https://github.com/ObitoAbyss/Re-Anime-X/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-STABLE%20APK-4D7C0F?style=flat&logo=android&logoColor=84CC16&labelColor=161B22" alt="Download Stable APK" width="215" /></a> </p>
 
-<br/>
-
-<a href="https://github.com/ObitoAbyss/Re-Anime-X-Nightly/releases/latest"> <img src="https://img.shields.io/badge/Download_Latest_Nightly_APK-7C3AED?style=for-the-badge&logo=android&logoColor=white" height="40" alt="Download Latest Nightly APK" /> </a> &nbsp; <a href="https://github.com/ObitoAbyss/Re-Anime-X/releases/latest"> <img src="https://img.shields.io/badge/Download_Stable_APK-22C55E?style=for-the-badge&logo=android&logoColor=white" height="40" alt="Download Stable APK" /> </a>
+<p> <a href="https://github.com/ObitoAbyss/Re-Anime-X-Nightly/releases/latest"><img src="https://img.shields.io/github/v/release/ObitoAbyss/Re-Anime-X-Nightly?include_prereleases&style=flat&logo=github&logoColor=C4B5FD&label=Nightly&labelColor=161B22&color=7C3AED" alt="Latest Nightly Release" /></a>&nbsp; <a href="https://github.com/ObitoAbyss/Re-Anime-X-Nightly/releases"><img src="https://img.shields.io/github/downloads/ObitoAbyss/Re-Anime-X-Nightly/total?style=flat&logo=github&logoColor=38BDF8&label=Downloads&labelColor=161B22&color=0284C7" alt="Nightly Downloads" /></a>&nbsp; <img src="https://img.shields.io/badge/Install-Side--by--Side-6D28D9?style=flat&labelColor=161B22" alt="Side-by-Side Install" />&nbsp; <a href="https://github.com/ObitoAbyss/Re-Anime-X/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-4D7C0F?style=flat&logo=gnu&logoColor=84CC16&labelColor=161B22" alt="GPL-3.0 License" /></a> </p>
 
 </div>
 
